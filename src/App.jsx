@@ -1,8 +1,9 @@
 
+// src/App.jsx
 import React from "react";
 import { Routes, Route, NavLink, Outlet } from "react-router-dom";
-import Dashboard from "./components/Dashboard.jsx";
-import BookDetail from "./components/BookDetail.jsx";
+import Dashboard from "./views/Dashboard.jsx";
+import BookDetail from "./views/BookDetails.jsx";
 import "./App.css";
 
 export default function App() {
@@ -29,7 +30,6 @@ export default function App() {
 }
 
 function Layout() {
-  // Shared header remains visible on all routes (dashboard + detail)
   return (
     <div>
       <header className="header">
@@ -40,4 +40,3 @@ function Layout() {
     </div>
   );
 }
-
